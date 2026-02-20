@@ -1,0 +1,19 @@
+{
+  "name": "sauce-ui-automation",
+  "version": "1.0.0",
+  "description": "Sesi 11 - POM with Visual Regression",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/specs/*.js"
+  },
+  "author": "Reyhan Yosafat Silalahi",
+  "license": "ISC",
+  "dependencies": {
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0",
+    "selenium-webdriver": "^4.0.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.0.0"
+  }
+}
